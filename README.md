@@ -3,7 +3,7 @@
 > 一个 DeepSeek Harness 插件：在一个会话里打开它，此后**每 10 轮对话**，它自动把你这段时间提的
 > 新要求回写进那个会话里创建的 skill；没有新要求就跳过，一个字都不改。
 
-![status](https://img.shields.io/badge/DSH-plugin-0.1.0-7c5cff) ![license](https://img.shields.io/badge/license-MIT-3aa0ff)
+[![repo](https://img.shields.io/badge/github-Xiaoyangtai%2Fdsh--skill--autotune-181717?logo=github&logoColor=white)](https://github.com/Xiaoyangtai/dsh-skill-autotune) ![status](https://img.shields.io/badge/DSH-plugin-0.1.0-7c5cff) ![license](https://img.shields.io/badge/license-MIT-3aa0ff)
 
 ## 它解决什么问题
 
@@ -31,7 +31,7 @@ plugin_manager install_bundle /absolute/path/to/dsh-skill-autotune
 这个插件没有发到 npm，也不在插件市场里，所以别人看到这个仓库后的安装方式是**先拿目录、再登记**：
 
 ```bash
-git clone https://github.com/<your-name>/dsh-skill-autotune.git
+git clone https://github.com/Xiaoyangtai/dsh-skill-autotune.git
 ```
 
 然后在自己 DSH 的会话里说一句：
