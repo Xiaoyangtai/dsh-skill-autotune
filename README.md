@@ -26,6 +26,25 @@ plugin_manager install_bundle /absolute/path/to/dsh-skill-autotune
 `<profile>/node_modules/@local/dsh-skill-autotune`，并在 `<profile>/package.json` 的
 `dsh.profile.bundles` 里加上 `@local/dsh-skill-autotune`。
 
+### 别人怎么装（从 GitHub）
+
+这个插件没有发到 npm，也不在插件市场里，所以别人看到这个仓库后的安装方式是**先拿目录、再登记**：
+
+```bash
+git clone https://github.com/<your-name>/dsh-skill-autotune.git
+```
+
+然后在自己 DSH 的会话里说一句：
+
+> 把 `/path/to/dsh-skill-autotune` 用 plugin_manager install_bundle 装上
+
+或者等价地执行 `plugin_manager install_bundle /path/to/dsh-skill-autotune`，重启 DSH 即可。整个插件
+**零运行时依赖**（客户端侧只用宿主注入的 react），克隆下来就是全部。
+
+两点如实说明：仓库里的代码是公开可下载的（clone / Download ZIP 都行），但「下载」不等于「自动装进
+DSH」——登记进 profile 的那一步必须由插件的使用者在自己的 DSH 里完成；另外它只在
+**DSH 0.2.2-rc.5 / macOS** 上验证过，客户端槽位 id 和宿主事件名都与 DSH 版本耦合，换版本可能需要小改。
+
 ## 打开 / 关闭
 
 按会话隔离，默认关闭。两种入口：
