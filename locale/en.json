@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill autotune",
+    "description": "Opt-in per session: every N turns, fold your new requirements back into the skill created in this session; skip when there is nothing new."
+  }
+}

@@ -1,0 +1,5 @@
+# @local/dsh-skill-autotune：宿主一半（定时检查点 + /skill-tune 命令）与
+# 客户端一半（输入框左侧开关）由同一个包提供，客户端入口见 package.json 的 dsh.client。
+- insert:
+    - id: skill-autotune
+      name: "@local/dsh-skill-autotune"
